@@ -9,3 +9,5 @@ Sayan: On time
 Kgothatso: On time
 Tarshen: On time
 Donald: Absent
+
+Meeting time: Feb 27th 12:30
