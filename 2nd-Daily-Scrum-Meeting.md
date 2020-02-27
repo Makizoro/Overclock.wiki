@@ -6,3 +6,12 @@ We discussed the ERD Diagram in further detail including new tables and relation
          in php once the lamp server is set up
       3. Database queries should validate login details when a user logs in. CSI records will 
          need to be returned through a separate function as well
+
+Attendance:
+Thapelo: late
+Sayan: On time
+Kgothatso: On time
+Tarshen: On time
+Donald: Absent
+
+Meeting time: Feb 26th 09:45
