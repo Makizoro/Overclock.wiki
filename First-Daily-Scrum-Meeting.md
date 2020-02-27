@@ -8,3 +8,11 @@ We discussed our priorities in the backlog (User Interface), split them up into 
 4. The login details database table - Terrence Sealetsa
 5. The hashing of the database login details - Alungile Donald Tshangela
 
+Attendance:
+Thapelo: On time
+Sayan: On time
+Kgothatso: On time
+Tarshen: On time
+Donald: Late
+
+Meeting time: Feb 25th 13:30
