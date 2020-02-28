@@ -1,0 +1,3 @@
+28/02/2020, 19:00-19:20.
+
+![](![Screenshot_20200228-191735_WhatsApp](https://user-images.githubusercontent.com/61150287/75576112-ccf61780-5a68-11ea-8f62-04f55511929e.jpg) ![Screenshot_20200228-191713_WhatsApp](https://user-images.githubusercontent.com/61150287/75576258-d8e1d980-5a68-11ea-8095-b42d547b2342.jpg) ![Screenshot_20200228-193229_WhatsApp](https://user-images.githubusercontent.com/61150287/75576476-e8612280-5a68-11ea-878f-c59e949baa11.jpg) ![Screenshot_20200228-191727_WhatsApp](https://user-images.githubusercontent.com/61150287/75576599-f3b44e00-5a68-11ea-9270-3c449e2e2a41.jpg))
