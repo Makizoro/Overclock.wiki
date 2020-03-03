@@ -1,4 +1,4 @@
-                                SPRINTRETRO                                         
+                                SPRINT RETROSPECTIVE                                         
 1. current ERD
 2. interface diagram
 3. update from android 3.0.1 to latest version
