@@ -12,4 +12,6 @@
 12. UI update - Sayan
 13. backend update  - Donald
 
-meeting date : 03 March 2020, 13:30 - 14:00.
+Attendance: Thapelo: Late Sayan: On time Kgothatso: Late Tarshen: Absent Donald: On time
+
+Meeting time: Mar 2nd 09:00
