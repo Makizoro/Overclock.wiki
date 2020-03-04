@@ -1,1 +1,1 @@
-To organize our daily scrum meetings.
+To organize our pages.
