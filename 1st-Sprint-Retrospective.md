@@ -7,7 +7,7 @@
 7. club admin
 8. high level planning - Tarshen
 9. managing github -MKZ
-10. circleCI to TravisCI
+10. circleCI to TravisCI -MKZ
 11. managing user stories - Terrence
 12. UI update - Sayan
 13. backend update  - Donald
