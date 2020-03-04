@@ -5,4 +5,4 @@
 
 Attendance: Thapelo: On time Sayan: On time Kgothatso: On time Tarshen: Absent Donald: Absent
 
-Meeting time: Mar 3rd 10:00
+Meeting time: Mar 3rd 13:30
