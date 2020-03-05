@@ -27,3 +27,4 @@ if Travis CI not working in 3 days. Consider sticking with Circle CI
 
 Weight user stories between UX, Design, Front, Back parts
 
+Date: 3 March 2020
