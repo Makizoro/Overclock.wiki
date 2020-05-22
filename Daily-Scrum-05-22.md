@@ -1,0 +1,1 @@
+Code Cove and travis needs to be up, lamp server up and running. Android testing going to commence for Retrospective on Monday.
