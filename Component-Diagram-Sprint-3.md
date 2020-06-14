@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/58662650/84595527-a5c92780-ae58-11ea-84c7-74f0d9face7e.png)
+![](https://user-images.githubusercontent.com/58662650/84596913-abc30680-ae60-11ea-954b-e3cae97bb197.png)
 
 Description:
 
