@@ -2,7 +2,10 @@
 
 Description:
 
-The user enters the system and the login page provides the interface.
+The user enters the system and the login page provides the interface. The user can choose to login or click register
+
+If the user clicks register, the register page interface will open where the user can submit credentials. An sql command will be sent to validate these credentials. The user will then be logged in automatically upon successful credential validation
+
 When the user enters login details and requests to log on, and sql command is sent to the lamp server mysql database to validate credentials
 
 Upon successful login, the user is sent to the home page which provides the interface. SQL commands are sent to retrieve the clubs, societies and interest groups to display them. Depending on the type of user (normal, CSI_user, or admin); the app will allow/disallow certain functionality).
