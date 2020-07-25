@@ -1,0 +1,1 @@
+Firebase app can now also register users as well as sign them in.
