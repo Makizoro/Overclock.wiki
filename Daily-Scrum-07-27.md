@@ -1,0 +1,3 @@
+Able to view data for CSIs. All that's needed is to write the queries to fetch clubs only or societies only etc...
+
+Diagrams are all updated. No response from Rylan yet
