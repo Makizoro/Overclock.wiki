@@ -1,0 +1,1 @@
+Web app has been made just left with connection to firebase.
