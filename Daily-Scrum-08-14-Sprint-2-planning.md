@@ -1,7 +1,8 @@
-User stories:
+US 1: Notification button
+US 2: Swipe left and right green and red
+US 3: Navigation drawer
+US 4: User Profile page
+US 5: Welcome Home Page
+US 6: Add subscribed CSI to profile
 
-1: Welcome back page when logging in
-2: Green highlights when accepting a CSI
-3: Red highlights when rejecting a CSI
-4: A nav bar to hold all the different activities
-5: A notification feed button on the user's profile page
+Add log out button to side bar
