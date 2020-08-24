@@ -1,0 +1,1 @@
+Sayan has been absent from the last few meetings. Just following up on that
