@@ -1,0 +1,1 @@
+Make sure that the app is consistent between all members of the group
