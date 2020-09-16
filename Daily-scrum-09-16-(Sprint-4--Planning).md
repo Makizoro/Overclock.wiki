@@ -9,3 +9,5 @@ Caddy coming up with ideas for CSI navigation.
 Come up with a logo.
 
 Continue adapting the website to resemble the apps functionality.
+
+Forum page on the CSI profile page. (Forum on Left, Description on right)
